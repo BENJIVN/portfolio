@@ -1,4 +1,10 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio
+
+My personal site: projects, experience, and what I'm building.
+
+## Stack
+
+Next.js * Typescript * Tailwind CSS 
 
 ## Getting Started
 
